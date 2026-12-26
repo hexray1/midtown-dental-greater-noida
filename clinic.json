@@ -1,0 +1,243 @@
+{
+ "slug": "midtown-dental-greater-noida",
+ "name": "Midtown Dental Care",
+ "short_name": "Midtown Dental",
+ "brand_mark": "M",
+ "tagline": "Dental Clinic · Beta I, Greater Noida",
+ "city": "Greater Noida",
+ "area": "Beta I",
+ "state": "Uttar Pradesh",
+ "pincode": "201310",
+ "address": "C-12A, 6th Meridian Road, Block C, Beta I, Greater Noida, Uttar Pradesh 201310",
+ "landmark": "Block C, Beta I, on 6th Meridian Road, Kasna side.",
+ "phone_display": "062803 87726",
+ "phone_tel": "+916280387726",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 315,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Midtown+Dental+Care+Greater+Noida+Beta+I",
+ "maps_embed": null,
+ "site_url": "https://midtown-dental-greater-noida.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Sunday",
+   "time": "10:00 AM – 1:30 PM, 5:00 – 8:00 PM"
+  }
+ ],
+ "hours_summary": "Open daily 10 AM–1:30 PM & 5–8 PM",
+ "open_hours": {
+  "0": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "1": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "2": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "3": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "4": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "5": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ],
+  "6": [
+   [
+    10,
+    13.5
+   ],
+   [
+    17,
+    20
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Seema",
+  "role": "Dental Surgeon",
+  "qualifications": null,
+  "bio": [
+   "Dr. Seema leads care at Midtown Dental Care, Beta I, Greater Noida. Patient reviews consistently describe her as professional, polite and patient — someone who explains every procedure step by step and makes nervous patients comfortable.",
+   "The clinic, listed as women-owned and established in 2020 on public listings, offers personalised treatment for the whole family, from scaling and fillings to root canal treatment and crowns."
+  ],
+  "focus": [
+   "Root Canal Treatment",
+   "Teeth Scaling & Cleaning",
+   "Crowns & Fillings",
+   "Family Dentistry"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "English"
+ ],
+ "services_listed": [
+  "root-canal",
+  "crowns-bridges",
+  "cleaning-whitening",
+  "kids-dentistry"
+ ],
+ "facilities": [
+  "Women-owned clinic",
+  "Wheelchair-accessible car park",
+  "Appointments recommended",
+  "Google Pay & NFC payments accepted"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#0e7490",
+  "accent_d": "#0a5a70",
+  "accent_soft": "#e0f2f7",
+  "ink": "#08222b",
+  "ink_2": "#0e3340",
+  "glow": "rgba(14,116,144,.22)"
+ },
+ "images": {
+  "hero": "3845624.jpg",
+  "about": "3845125.jpg",
+  "doctor": "4269361.jpg",
+  "gallery": [
+   "3845624.jpg",
+   "3845189.jpg",
+   "4269370.jpg",
+   "6627562.jpg",
+   "6502306.jpg",
+   "3845548.jpg",
+   "4269362.jpg",
+   "6809634.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Gentle family dentistry in *Beta I*",
+   "Greater Noida smiles, cared for"
+  ],
+  "hero_sub": "Midtown Dental Care offers affordable, quality dental care for Greater Noida and nearby areas — personalised treatment, careful explanations and a team that treats your oral health as its own.",
+  "why_intro": "Why Beta I families trust Midtown",
+  "why_points": [
+   [
+    "Explained, never rushed",
+    "Dr. Seema explains each step clearly, so you always know what is happening and why."
+   ],
+   [
+    "Comfort first",
+    "Reviews repeatedly mention feeling completely comfortable — even during root canal treatment."
+   ],
+   [
+    "Honest, reasonable pricing",
+    "Patients describe cost-effective treatment with no unnecessary extras pushed on them."
+   ],
+   [
+    "Open every day",
+    "Morning and evening sessions seven days a week at Block C, Beta I, fit around school and office."
+   ]
+  ],
+  "about_intro": "A neighbourhood clinic with a family-dentist heart",
+  "about_paras": [
+   "Midtown Dental Care at C-12A, Block C, Beta I serves Greater Noida and nearby areas with affordable, quality dental care. The clinic says it well: with proper planning and excellent skill, your oral and overall health is treated as if it were their own.",
+   "Listed as a women-owned clinic established in 2020, Midtown has built its reputation one family at a time — parents, children and grandparents returning for scaling, fillings, crowns and root canal care."
+  ],
+  "doctor_intro": "Dr. Seema is praised in review after review for professional, polite care and a calm way of explaining treatment by priority.",
+  "journey_intro": "A calm, clear path from your first visit to a healthy, confident smile.",
+  "reviews_intro": "What Greater Noida patients say about Dr. Seema and Midtown Dental Care.",
+  "location_note": "We are at C-12A, 6th Meridian Road, Block C, Beta I, Greater Noida — easy to reach from Beta I, Beta II, Kasna and nearby sectors.",
+  "footer_about": "Midtown Dental Care, Beta I, Greater Noida — affordable, personalised family dentistry led by Dr. Seema, open every day.",
+  "cta_title": "Book a visit that fits your day",
+  "cta_sub": "Morning or evening, seven days a week — call Midtown Dental Care to plan your treatment.",
+  "seo_title": "Midtown Dental Care, Beta I Greater Noida | Dr. Seema",
+  "seo_desc": "Midtown Dental Care at Block C, Beta I, Greater Noida — gentle root canal, scaling, crowns and family dentistry by Dr. Seema. Open daily. Call 062803 87726."
+ },
+ "reviews": [
+  {
+   "name": "Ganesh Rokade",
+   "stars": 5,
+   "treatment": "Dental Care",
+   "text": "Exceptional dental care with Dr. Seema at Midtown Dental Care. Her expertise, professionalism and compassionate approach make her a standout dentist."
+  },
+  {
+   "name": "Deepak Kumar Yadav",
+   "stars": 5,
+   "treatment": "Teeth Scaling",
+   "text": "I recently got my teeth scaling done here and had an amazing experience. Dr. Seema was very professional, polite, and made me feel completely comfortable throughout the procedure."
+  },
+  {
+   "name": "Arun Panth",
+   "stars": 5,
+   "treatment": "Dental Care",
+   "text": "It was a really nice experience with Dr Seema. She is very cordial and explains things carefully. Great clinic."
+  }
+ ],
+ "faqs": [
+  [
+   "Where is Midtown Dental Care located?",
+   "C-12A, 6th Meridian Road, Block C, Beta I, Greater Noida, Uttar Pradesh 201310."
+  ],
+  [
+   "What are the clinic hours?",
+   "Open every day, 10 AM–1:30 PM and 5–8 PM, including Sundays."
+  ],
+  [
+   "Who is the doctor at Midtown Dental Care?",
+   "Dr. Seema leads treatment at the clinic, supported by a team of dentists."
+  ],
+  [
+   "Is the clinic suitable for children and families?",
+   "Yes — reviews mention whole families and children being treated here with patience and care."
+  ],
+  [
+   "How do I book an appointment?",
+   "Call 062803 87726. Appointments are recommended so your visit stays unhurried."
+  ],
+  [
+   "What does treatment cost?",
+   "Patients describe pricing as reasonable and cost-effective. Your exact estimate is confirmed after examination — please ask on call."
+  ]
+ ]
+}
